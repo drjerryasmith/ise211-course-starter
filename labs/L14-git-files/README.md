@@ -20,14 +20,14 @@ Two functions in `readings.cpp`:
 `main.cpp` opens `data/readings.csv` with an `std::ifstream`, prints the summary, and writes it to `summary.txt` with an `std::ofstream`. The tests use `std::istringstream`, a stream made from a string, so they don't need files.
 
 ## Before you start: Git, part 1 (in class)
-Your GitHub account and the course organization invitation come first (see the Session 19 notes). Then, in the container:
+Your GitHub account comes first (Getting Set Up). Then, in the container:
 ```
 git config --global user.name "Your Name"
 git config --global user.email "you@uncw.edu"
 ```
-Your instructor creates a private repository for you and your lab partner, `ise211-lab14-<names>`. One of you clones it, copies this lab folder in, and makes the first commit:
+One partner makes the pair's repository on GitHub: **New repository**, Owner: you, name `ise211-lab14-<names>`, **Private**, no README. Then **Settings › Collaborators › Add people**: add your partner and `drjerryasmith` (the instructor). Your partner accepts the invitation from the email or github.com/notifications. The partner who made it clones it (OWNER-USERNAME is their GitHub username), copies this lab folder in, and makes the first commit:
 ```
-git clone https://github.com/<org>/ise211-lab14-<names>.git
+git clone https://github.com/OWNER-USERNAME/ise211-lab14-<names>.git
 cd ise211-lab14-<names>
 git add .
 git commit -m "Add Lab 14 starter"
