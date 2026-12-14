@@ -11,7 +11,7 @@ Everything you build in ISE 211 lives here: one folder per lab, the shared build
    ```
    You should see `All set`. If not, post the output in the Canvas Q&A discussion.
 
-No Docker? Open the starter in [GitHub Codespaces](https://codespaces.new/jsmith0475/ise211-course-starter) instead: same container, in the browser. The **Getting Set Up** page in Canvas has the steps.
+No Docker? Open the starter in [GitHub Codespaces](https://codespaces.new/drjerryasmith/ise211-course-starter) instead: same container, in the browser. The **Getting Set Up** page in Canvas has the steps.
 
 ## Every lab works the same way
 ```
