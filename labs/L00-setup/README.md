@@ -57,11 +57,15 @@ The bug is about **type**. `total` is an `int`, and `3` is an `int`. What kind o
 ## Stretch (optional)
 Change `average3` back to the buggy version and try `average3(-1, -1, 0)`. Which way does C round a negative result: down, or toward zero?
 
+When you're done, put the fixed `average3` back, run `make test` again, and check that every test passes before you zip the lab.
+
 ## Predict-or-count question (not scored in this lab)
-In `ANSWERS.md`, section 3: what did `average3(1, 2, 2)` return before your fix, and which idea explains it? Points are for a prediction written first and an explanation that names the idea; a wrong prediction loses nothing.
+In `ANSWERS.md`, section 3: what did `average3(1, 2, 2)` return before your fix, and which idea explains it? Write your prediction first, then an explanation that names the idea. This question isn't scored in Lab 00 (the lab grade comes from the tests), and a wrong prediction costs nothing.
 
 ## In-class lab
 This lab is meant to be finished in class. It's scored on the tests only (given and hidden, out of 100). The predict-or-count question and the comments below aren't scored here, but do them: they're how the idea sticks, and later labs score them.
+
+If your setup stalls, switch to GitHub Codespaces (Getting Set Up, step 5). If that doesn't work either, post your setup check output in the Q&A discussion: you then have until the start of Session 2 to hand in Lab 00, with no penalty.
 
 ## What to submit
 Zip the `L00-setup` folder (`average.c` and `ANSWERS.md` are what matter) and upload it to the Lab 00 assignment in Canvas. Run `make clean` first so the zip is small.
