@@ -9,6 +9,10 @@ RUN apt-get update && DEBIAN_FRONTEND=noninteractive apt-get install -y --no-ins
         build-essential gdb valgrind cmake make git vim less \
         clangd clang-format python3 python3-matplotlib ca-certificates eza fzf tmux iputils-ping zip unzip \
     && rm -rf /var/lib/apt/lists/*
+# Trust the course folder in Git. In Codespaces the files belong to another user while the
+# container runs as root, so Git calls the folder "unsafe" and VS Code offers to publish it
+# as a brand-new repository named "work". This keeps Source Control pointed at the real repo.
+RUN git config --system --add safe.directory '*'
 # gdb refuses to run as a non-owner on some mounts; make it quiet and useful.
 RUN printf 'set confirm off\nset pagination off\nset print pretty on\n' > /root/.gdbinit
 # fzf key bindings in bash: Ctrl-R searches history, Ctrl-T inserts a file path.
